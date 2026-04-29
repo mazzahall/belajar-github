@@ -6,3 +6,5 @@ gusdur
 SBY
 joko widodo
 prabowo
+
+albret
