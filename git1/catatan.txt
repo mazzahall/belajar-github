@@ -49,3 +49,16 @@ catatan :
 
 hash 1 : 8338e852f97cbcf16dc1650d688d776dcb7228ed
 hash 2 : 496ad539bd51cd6c9aa1a59d69ac2fca4f69eac9
+
+
+
+GIT reset
+perumpamaan 
+WD : kertas kosong 
+SA : kertas berada di meja guru
+commit : kertas di simpen di meja guru
+
+mode : 
+soft : perubahan di kembalikan ke SA
+mixed : perubahan kembali ke WD
+hard : dihapus/ reset
