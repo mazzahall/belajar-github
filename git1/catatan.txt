@@ -56,5 +56,7 @@ git checkout namabranch : mengubah commit pindah branch
 git branch -d namabranch : menghapus branch juga
 git branch --delete namabranch : menghapus branch
 
+git merge namabranch : buat manggabungkan 2 branch
 
+q
 
