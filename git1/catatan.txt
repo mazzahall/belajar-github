@@ -49,3 +49,12 @@ catatan :
 
 hash 1 : 8338e852f97cbcf16dc1650d688d776dcb7228ed
 hash 2 : 496ad539bd51cd6c9aa1a59d69ac2fca4f69eac9
+
+git switch namabranch : ganti branch lain
+git checkout namabranch : mengubah commit pindah branch
+
+git branch -d namabranch : menghapus branch juga
+git branch --delete namabranch : menghapus branch
+
+
+
