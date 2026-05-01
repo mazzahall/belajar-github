@@ -57,9 +57,11 @@ git branch -d namabranch : menghapus branch juga
 git branch --delete namabranch : menghapus branch
 
 git merge --abort : buat membatalkan merge conflict
+git stash : untuk melakukan perubahan pada branch, namun perubahan tersebut belum tersimpan di repository 
 
 cara merge spesifik ada commit
-1. bukan branch yg kita ingin gunakan perubahan pada commitnya git switch pada branch feature/c 
+1. buka branch yg kita ingin gunakan perubahan pada commitnya git switch pada branch feature/c 
 selanjutnya kita liat hash nya menggunkan git log --oneline 
 selanjutnya di copy hash code nya
 kita balik ke branch master lalu git cherry-pick paste hash code nya
+
